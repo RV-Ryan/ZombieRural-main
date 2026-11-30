@@ -249,7 +249,7 @@ MonoBehaviour:
   velocidadeAndar: 0.5
   velocidadeCorrer: 1
   distanciaVisao: 4.5
-  alcanceAtaque: 0.8
+  alcanceAtaque: 1
   vidaMaxima: 50
   danoAtaque: 10
   tempoEntreAtaques: 1
@@ -481,9 +481,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   m_ComponentVersion: 1
   m_AssetsPPU: 100
-  m_RefResolutionX: 102
-  m_RefResolutionY: 469
-  m_CropFrame: 0
+  m_RefResolutionX: 640
+  m_RefResolutionY: 360
+  m_CropFrame: 3
   m_GridSnapping: 2
   m_FilterMode: 0
   m_UpscaleRT: 0
@@ -996,7 +996,7 @@ MonoBehaviour:
   velocidadeAndar: 0.75
   velocidadeCorrer: 1.5
   distanciaVisao: 4.5
-  alcanceAtaque: 0.8
+  alcanceAtaque: 1
   vidaMaxima: 25
   danoAtaque: 15
   tempoEntreAtaques: 1.5
@@ -2066,7 +2066,7 @@ MonoBehaviour:
   velocidadeAndar: 0.5
   velocidadeCorrer: 1
   distanciaVisao: 4.5
-  alcanceAtaque: 0.8
+  alcanceAtaque: 1
   vidaMaxima: 50
   danoAtaque: 10
   tempoEntreAtaques: 1
@@ -2983,7 +2983,7 @@ MonoBehaviour:
   velocidadeAndar: 0.75
   velocidadeCorrer: 1.5
   distanciaVisao: 4.5
-  alcanceAtaque: 0.8
+  alcanceAtaque: 1
   vidaMaxima: 25
   danoAtaque: 15
   tempoEntreAtaques: 1.5
@@ -3297,7 +3297,7 @@ MonoBehaviour:
   velocidadeAndar: 0.35
   velocidadeCorrer: 0.7
   distanciaVisao: 4.5
-  alcanceAtaque: 0.8
+  alcanceAtaque: 1
   vidaMaxima: 100
   danoAtaque: 25
   tempoEntreAtaques: 0.75
@@ -3617,7 +3617,7 @@ MonoBehaviour:
   velocidadeAndar: 0.35
   velocidadeCorrer: 0.7
   distanciaVisao: 4.5
-  alcanceAtaque: 0.8
+  alcanceAtaque: 1
   vidaMaxima: 100
   danoAtaque: 25
   tempoEntreAtaques: 0.75
@@ -4560,7 +4560,7 @@ MonoBehaviour:
   velocidadeAndar: 0.75
   velocidadeCorrer: 1.5
   distanciaVisao: 4.5
-  alcanceAtaque: 0.8
+  alcanceAtaque: 1
   vidaMaxima: 25
   danoAtaque: 15
   tempoEntreAtaques: 1.5
@@ -4759,7 +4759,7 @@ MonoBehaviour:
   velocidadeAndar: 0.75
   velocidadeCorrer: 1.5
   distanciaVisao: 4.5
-  alcanceAtaque: 0.8
+  alcanceAtaque: 1
   vidaMaxima: 25
   danoAtaque: 15
   tempoEntreAtaques: 1.5
@@ -4936,7 +4936,7 @@ MonoBehaviour:
   velocidadeAndar: 0.5
   velocidadeCorrer: 1
   distanciaVisao: 4.5
-  alcanceAtaque: 0.8
+  alcanceAtaque: 1
   vidaMaxima: 50
   danoAtaque: 10
   tempoEntreAtaques: 1
@@ -5729,7 +5729,7 @@ MonoBehaviour:
   velocidadeAndar: 0.5
   velocidadeCorrer: 1
   distanciaVisao: 4.5
-  alcanceAtaque: 0.8
+  alcanceAtaque: 1
   vidaMaxima: 50
   danoAtaque: 10
   tempoEntreAtaques: 1
@@ -27216,7 +27216,7 @@ MonoBehaviour:
   velocidadeAndar: 0.35
   velocidadeCorrer: 0.7
   distanciaVisao: 4.5
-  alcanceAtaque: 0.8
+  alcanceAtaque: 1
   vidaMaxima: 100
   danoAtaque: 25
   tempoEntreAtaques: 0.75
@@ -27527,7 +27527,7 @@ MonoBehaviour:
   velocidadeAndar: 0.5
   velocidadeCorrer: 1
   distanciaVisao: 4.5
-  alcanceAtaque: 0.8
+  alcanceAtaque: 1
   vidaMaxima: 50
   danoAtaque: 10
   tempoEntreAtaques: 1
@@ -53425,7 +53425,7 @@ MonoBehaviour:
   velocidadeAndar: 0.5
   velocidadeCorrer: 1
   distanciaVisao: 4.5
-  alcanceAtaque: 0.8
+  alcanceAtaque: 1
   vidaMaxima: 50
   danoAtaque: 10
   tempoEntreAtaques: 1
@@ -53713,7 +53713,7 @@ MonoBehaviour:
   velocidadeAndar: 0.35
   velocidadeCorrer: 0.7
   distanciaVisao: 4.5
-  alcanceAtaque: 0.8
+  alcanceAtaque: 1
   vidaMaxima: 100
   danoAtaque: 25
   tempoEntreAtaques: 0.75
@@ -54044,7 +54044,7 @@ MonoBehaviour:
   velocidadeAndar: 0.35
   velocidadeCorrer: 0.7
   distanciaVisao: 4.5
-  alcanceAtaque: 0.8
+  alcanceAtaque: 1
   vidaMaxima: 100
   danoAtaque: 25
   tempoEntreAtaques: 0.75
@@ -54243,7 +54243,7 @@ MonoBehaviour:
   velocidadeAndar: 0.5
   velocidadeCorrer: 1
   distanciaVisao: 4.5
-  alcanceAtaque: 0.8
+  alcanceAtaque: 1
   vidaMaxima: 50
   danoAtaque: 10
   tempoEntreAtaques: 1
@@ -76531,7 +76531,7 @@ MonoBehaviour:
   velocidadeAndar: 0.35
   velocidadeCorrer: 0.7
   distanciaVisao: 4.5
-  alcanceAtaque: 0.8
+  alcanceAtaque: 1
   vidaMaxima: 100
   danoAtaque: 25
   tempoEntreAtaques: 0.75
@@ -77009,7 +77009,7 @@ MonoBehaviour:
   velocidadeAndar: 0.35
   velocidadeCorrer: 0.7
   distanciaVisao: 4.5
-  alcanceAtaque: 0.8
+  alcanceAtaque: 1
   vidaMaxima: 100
   danoAtaque: 25
   tempoEntreAtaques: 0.75
@@ -77339,7 +77339,7 @@ MonoBehaviour:
   velocidadeAndar: 0.35
   velocidadeCorrer: 0.7
   distanciaVisao: 4.5
-  alcanceAtaque: 0.8
+  alcanceAtaque: 1
   vidaMaxima: 100
   danoAtaque: 25
   tempoEntreAtaques: 0.75
@@ -77888,7 +77888,7 @@ MonoBehaviour:
   velocidadeAndar: 0.75
   velocidadeCorrer: 1.5
   distanciaVisao: 4.5
-  alcanceAtaque: 0.8
+  alcanceAtaque: 1
   vidaMaxima: 25
   danoAtaque: 15
   tempoEntreAtaques: 1.5
@@ -150179,7 +150179,7 @@ MonoBehaviour:
   velocidadeAndar: 0.75
   velocidadeCorrer: 1.5
   distanciaVisao: 4.5
-  alcanceAtaque: 0.8
+  alcanceAtaque: 1
   vidaMaxima: 25
   danoAtaque: 15
   tempoEntreAtaques: 1.5
@@ -150673,7 +150673,7 @@ MonoBehaviour:
   velocidadeAndar: 0.75
   velocidadeCorrer: 1.5
   distanciaVisao: 4.5
-  alcanceAtaque: 0.8
+  alcanceAtaque: 1
   vidaMaxima: 25
   danoAtaque: 15
   tempoEntreAtaques: 1.5
@@ -151093,7 +151093,7 @@ MonoBehaviour:
   textoAvisoHorda: {fileID: 1431575192}
   mensagemHordaIniciada: HORDA FINAL! DERROTE TODOS PARA EVACUAR!
   mensagemHelicopteroChegou: "O HELIC\xD3PTERO CHEGOU! CORRA PARA O RESGATE!"
-  mensagemTempoAcabou: O TEMPO ACABOU, GAME OVER!!
+  mensagemTempoAcabou: O TEMPO ACABOU!!
   telaGameOver: {fileID: 168352937}
   textoMotivoDerrota: {fileID: 348746263}
   textoPontuacaoDerrota: {fileID: 279613117}
@@ -431826,7 +431826,7 @@ MonoBehaviour:
   velocidadeAndar: 0.75
   velocidadeCorrer: 1.5
   distanciaVisao: 4.5
-  alcanceAtaque: 0.8
+  alcanceAtaque: 1
   vidaMaxima: 25
   danoAtaque: 15
   tempoEntreAtaques: 1.5
@@ -432148,7 +432148,7 @@ MonoBehaviour:
   velocidadeAndar: 0.35
   velocidadeCorrer: 0.7
   distanciaVisao: 4.5
-  alcanceAtaque: 0.8
+  alcanceAtaque: 1
   vidaMaxima: 100
   danoAtaque: 25
   tempoEntreAtaques: 0.75
@@ -432724,7 +432724,7 @@ MonoBehaviour:
   velocidadeAndar: 0.75
   velocidadeCorrer: 1.5
   distanciaVisao: 4.5
-  alcanceAtaque: 0.8
+  alcanceAtaque: 1
   vidaMaxima: 25
   danoAtaque: 15
   tempoEntreAtaques: 1.5
@@ -433470,7 +433470,7 @@ MonoBehaviour:
   velocidadeAndar: 0.35
   velocidadeCorrer: 0.7
   distanciaVisao: 4.5
-  alcanceAtaque: 0.8
+  alcanceAtaque: 1
   vidaMaxima: 100
   danoAtaque: 25
   tempoEntreAtaques: 0.75
@@ -433669,7 +433669,7 @@ MonoBehaviour:
   velocidadeAndar: 0.5
   velocidadeCorrer: 1
   distanciaVisao: 4.5
-  alcanceAtaque: 0.8
+  alcanceAtaque: 1
   vidaMaxima: 50
   danoAtaque: 10
   tempoEntreAtaques: 1
@@ -461872,7 +461872,7 @@ MonoBehaviour:
   velocidadeAndar: 0.5
   velocidadeCorrer: 1
   distanciaVisao: 4.5
-  alcanceAtaque: 0.8
+  alcanceAtaque: 1
   vidaMaxima: 50
   danoAtaque: 10
   tempoEntreAtaques: 1
@@ -462318,7 +462318,7 @@ CapsuleCollider2D:
   m_CompositeOperation: 0
   m_CompositeOrder: 0
   m_Offset: {x: 0.04, y: -0.05}
-  m_Size: {x: 0.4, y: 0.7}
+  m_Size: {x: 0.25, y: 0.4}
   m_Direction: 0
 --- !u!114 &1625993745
 MonoBehaviour:
@@ -463083,7 +463083,7 @@ MonoBehaviour:
   velocidadeAndar: 0.75
   velocidadeCorrer: 1.5
   distanciaVisao: 4.5
-  alcanceAtaque: 0.8
+  alcanceAtaque: 1
   vidaMaxima: 25
   danoAtaque: 15
   tempoEntreAtaques: 1.5
@@ -467737,7 +467737,7 @@ MonoBehaviour:
   velocidadeAndar: 0.5
   velocidadeCorrer: 1
   distanciaVisao: 4.5
-  alcanceAtaque: 0.8
+  alcanceAtaque: 1
   vidaMaxima: 50
   danoAtaque: 10
   tempoEntreAtaques: 1
@@ -522471,6 +522471,14 @@ PrefabInstance:
       propertyPath: m_Camera
       value: 
       objectReference: {fileID: 10213670}
+    - target: {fileID: 6163838226841684942, guid: 9782e28554e991d4bb4c162c0eb9a995, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6163838226841684942, guid: 9782e28554e991d4bb4c162c0eb9a995, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 6332873612896107190, guid: 9782e28554e991d4bb4c162c0eb9a995, type: 3}
       propertyPath: m_Name
       value: "Canvas Sele\xE7\xE3o "
