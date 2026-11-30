@@ -366,9 +366,9 @@ Camera:
   m_NormalizedViewPortRect:
     serializedVersion: 2
     x: 0
-    y: 0
-    width: 1
-    height: 1
+    y: 0.055555556
+    width: 0.33333334
+    height: 0.3333333
   near clip plane: 0.3
   far clip plane: 1000
   field of view: 60
@@ -481,8 +481,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   m_ComponentVersion: 1
   m_AssetsPPU: 100
-  m_RefResolutionX: 640
-  m_RefResolutionY: 360
+  m_RefResolutionX: 960
+  m_RefResolutionY: 540
   m_CropFrame: 3
   m_GridSnapping: 2
   m_FilterMode: 0
@@ -3415,7 +3415,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -0.00018310547, y: 600}
+  m_AnchoredPosition: {x: -0.00018310547, y: 500}
   m_SizeDelta: {x: 550, y: 120}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &345041106
@@ -4317,7 +4317,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: -100}
+  m_AnchoredPosition: {x: 0, y: -200}
   m_SizeDelta: {x: 200, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &438955502
@@ -149459,7 +149459,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -0.00018310547, y: -400.00006}
+  m_AnchoredPosition: {x: -0.00018310547, y: -500}
   m_SizeDelta: {x: 550, y: 120}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &982467464
@@ -172050,7 +172050,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: -140}
+  m_AnchoredPosition: {x: 0, y: -240}
   m_SizeDelta: {x: 550, y: 120}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1198425743
@@ -433889,7 +433889,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -0.000061035156, y: -400}
+  m_AnchoredPosition: {x: -0.000061035156, y: -500}
   m_SizeDelta: {x: 550, y: 120}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1457963963
@@ -462387,7 +462387,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -0.000061035156, y: -100}
+  m_AnchoredPosition: {x: -0.000061035156, y: -200}
   m_SizeDelta: {x: 200, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1639025195
@@ -465048,7 +465048,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -0.00012207031, y: -300}
+  m_AnchoredPosition: {x: -0.00012207031, y: -400}
   m_SizeDelta: {x: 550, y: 120}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1744429086
@@ -468565,7 +468565,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: -400}
+  m_AnchoredPosition: {x: 0, y: -500}
   m_SizeDelta: {x: 450, y: 120}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &2027275157
@@ -521459,7 +521459,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -0.000061035156, y: 600}
+  m_AnchoredPosition: {x: -0.000061035156, y: 500}
   m_SizeDelta: {x: 550, y: 120}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &2085873123
@@ -522347,6 +522347,10 @@ PrefabInstance:
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 719264993}
+    - target: {fileID: 1576177578531183876, guid: 9782e28554e991d4bb4c162c0eb9a995, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -50
+      objectReference: {fileID: 0}
     - target: {fileID: 4596525859661229280, guid: 9782e28554e991d4bb4c162c0eb9a995, type: 3}
       propertyPath: m_Colors.m_PressedColor.b
       value: 0.11098258
@@ -522387,6 +522391,10 @@ PrefabInstance:
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 719264993}
+    - target: {fileID: 5216692597320939005, guid: 9782e28554e991d4bb4c162c0eb9a995, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -50
+      objectReference: {fileID: 0}
     - target: {fileID: 5230611557189775295, guid: 9782e28554e991d4bb4c162c0eb9a995, type: 3}
       propertyPath: m_Pivot.x
       value: 0
@@ -522483,8 +522491,16 @@ PrefabInstance:
       propertyPath: m_Name
       value: "Canvas Sele\xE7\xE3o "
       objectReference: {fileID: 0}
+    - target: {fileID: 7212058613519680300, guid: 9782e28554e991d4bb4c162c0eb9a995, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 320
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
-    m_RemovedGameObjects: []
+    m_RemovedGameObjects:
+    - {fileID: 8655472411258562318, guid: 9782e28554e991d4bb4c162c0eb9a995, type: 3}
+    - {fileID: 4433541315778596094, guid: 9782e28554e991d4bb4c162c0eb9a995, type: 3}
+    - {fileID: 2615388189401441891, guid: 9782e28554e991d4bb4c162c0eb9a995, type: 3}
+    - {fileID: 7947466449690900832, guid: 9782e28554e991d4bb4c162c0eb9a995, type: 3}
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: 5230611557189775295, guid: 9782e28554e991d4bb4c162c0eb9a995, type: 3}
       insertIndex: -1
@@ -522529,11 +522545,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 174928227484673596, guid: 260c2587d0d58b440b9a262e743b41d0, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 120
+      value: 20
       objectReference: {fileID: 0}
     - target: {fileID: 174928227484673596, guid: 260c2587d0d58b440b9a262e743b41d0, type: 3}
       propertyPath: m_LocalEulerAnglesHint.y
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1573242271436042184, guid: 260c2587d0d58b440b9a262e743b41d0, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 500
       objectReference: {fileID: 0}
     - target: {fileID: 2169295909164551836, guid: 260c2587d0d58b440b9a262e743b41d0, type: 3}
       propertyPath: m_text
