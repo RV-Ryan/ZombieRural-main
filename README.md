@@ -48,6 +48,8 @@ Enviar pelo Google Classroom um arquivo de texto contendo:
 2. Link do repositório GitHub com o código-fonte.
 3. Link do vídeo de gameplay no YouTube.
 
+## Feitos por Brunno Ryan & Caio Cesar
+
 ## 📚 Referência
 
 [Zombie Rural — Vídeo de referência](https://www.youtube.com/watch?v=vqDu9_FdA0A&t=29s)
