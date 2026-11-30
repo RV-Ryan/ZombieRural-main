@@ -118,7 +118,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Attack1_0_0
+      name: Attack1_0
       rect:
         serializedVersion: 2
         x: 0
@@ -131,16 +131,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 7ee14fe89d6912dc0800000000000000
-      internalID: -3665482760552440089
+      spriteID: 11288f459c8584c4f97c1ccb6e6758f2
+      internalID: -2138021575
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_0_1
+      name: Attack1_1
       rect:
         serializedVersion: 2
         x: 128
@@ -153,16 +153,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 3e8019ab9429f0a90800000000000000
-      internalID: -7345491621857654557
+      spriteID: b4ebe62bc71227a4fb1fa2f1a92adb3a
+      internalID: 1090196754
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_0_2
+      name: Attack1_2
       rect:
         serializedVersion: 2
         x: 256
@@ -175,16 +175,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 9479209f2cec03f90800000000000000
-      internalID: -6975848486000224439
+      spriteID: e726c76c7956d0049838781d8c72aff0
+      internalID: 2094088556
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_0_3
+      name: Attack1_3
       rect:
         serializedVersion: 2
         x: 384
@@ -197,16 +197,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 5f394f3a0b9acac00800000000000000
-      internalID: 913291400579421173
+      spriteID: 6584566243d2e7c488fef5734bea6314
+      internalID: 838276950
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_0_4
+      name: Attack1_4
       rect:
         serializedVersion: 2
         x: 512
@@ -219,16 +219,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 64b0005ce9454b9f0800000000000000
-      internalID: -453644621570897082
+      spriteID: 1982ec30e4571af46a94358acaa6722d
+      internalID: -2082970575
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_0_5
+      name: Attack1_5
       rect:
         serializedVersion: 2
         x: 640
@@ -241,16 +241,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 469e595522c305b10800000000000000
-      internalID: 1968139155323349348
+      spriteID: 2ecd3423d29bdc34cb12eea3de5eb614
+      internalID: -378865914
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_0_6
+      name: Attack1_6
       rect:
         serializedVersion: 2
         x: 768
@@ -263,16 +263,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: a46d081b131b6cf80800000000000000
-      internalID: -8086581253907622326
+      spriteID: 28e0e8c699bc1bb46a5e0f5e7a08ca39
+      internalID: 2064738858
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_0_7
+      name: Attack1_7
       rect:
         serializedVersion: 2
         x: 896
@@ -285,16 +285,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 519dce8127f113340800000000000000
-      internalID: 4841685649304901909
+      spriteID: 656fcb96ff2f6f146ab08a436f3a73ed
+      internalID: -584021511
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_0_8
+      name: Attack1_8
       rect:
         serializedVersion: 2
         x: 1024
@@ -307,16 +307,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 2522eb9f7e624f370800000000000000
-      internalID: 8355345986448400978
+      spriteID: 8d407d2909ae4fb43a91979b04635982
+      internalID: -1408849361
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_0_9
+      name: Attack1_9
       rect:
         serializedVersion: 2
         x: 1152
@@ -329,16 +329,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: f35bf38df47aeac70800000000000000
-      internalID: 8984302268023027007
+      spriteID: b5a687a34e017a54fa1936645cf8a68a
+      internalID: -1285473387
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_0_10
+      name: Attack1_10
       rect:
         serializedVersion: 2
         x: 1280
@@ -351,16 +351,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 956f995689a8b84e0800000000000000
-      internalID: -1978335224154950055
+      spriteID: 3e442776038a91e4991e4e18b664be13
+      internalID: -2021211199
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_0_11
+      name: Attack1_11
       rect:
         serializedVersion: 2
         x: 1408
@@ -373,16 +373,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: d0652b042cd7f43f0800000000000000
-      internalID: -914373926070364659
+      spriteID: bd7fdb8d65b818f4d8fa76b990794d61
+      internalID: -821803311
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_0_12
+      name: Attack1_12
       rect:
         serializedVersion: 2
         x: 1536
@@ -395,16 +395,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: facd466ac6c8f9d10800000000000000
-      internalID: 2134579146672889007
+      spriteID: 5d027d284d573b140808c317004d2b31
+      internalID: 1479134285
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_0_13
+      name: Attack1_13
       rect:
         serializedVersion: 2
         x: 1664
@@ -417,16 +417,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: b22e127d55a15f860800000000000000
-      internalID: 7562980105222480427
+      spriteID: 8b33c5f3745273c429cd1bbf33b8ba36
+      internalID: 593358398
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_0_14
+      name: Attack1_14
       rect:
         serializedVersion: 2
         x: 1792
@@ -439,16 +439,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: ba301da6b56565d10800000000000000
-      internalID: 2113972025731122091
+      spriteID: afb7ad2a2f7462343b9fd68155ded513
+      internalID: -1833378686
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_1_0
+      name: Attack1_15
       rect:
         serializedVersion: 2
         x: 0
@@ -461,16 +461,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: ac2e6576af788d480800000000000000
-      internalID: -8874193556188241206
+      spriteID: a6e7933b27c0d2d4a893b487e738a8bc
+      internalID: -1189388820
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_1_1
+      name: Attack1_16
       rect:
         serializedVersion: 2
         x: 128
@@ -483,16 +483,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: bb275175098a146f0800000000000000
-      internalID: -702094729003306309
+      spriteID: 802ac91bb2844a54e8663c4b08a0d27e
+      internalID: 516451157
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_1_2
+      name: Attack1_17
       rect:
         serializedVersion: 2
         x: 256
@@ -505,16 +505,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: bcf1883cfac2bd730800000000000000
-      internalID: 4024859825397047243
+      spriteID: c219e9f50cd45fe4caaac798ce4371e4
+      internalID: 884942860
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_1_3
+      name: Attack1_18
       rect:
         serializedVersion: 2
         x: 384
@@ -527,16 +527,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 9e95f6ae8a3291b20800000000000000
-      internalID: 3105552626443311593
+      spriteID: a411e4faf1da21242b870b4217d4e26e
+      internalID: 734745726
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_1_4
+      name: Attack1_19
       rect:
         serializedVersion: 2
         x: 512
@@ -549,16 +549,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: a3550040167a2e680800000000000000
-      internalID: -8727229092769802950
+      spriteID: c1628dce1ab7efe46ac126b956469b18
+      internalID: -300266010
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_1_5
+      name: Attack1_20
       rect:
         serializedVersion: 2
         x: 640
@@ -571,16 +571,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 1befa6b06413e7180800000000000000
-      internalID: -9115794418842272079
+      spriteID: ffafba9af62cb4e4fa6f726c4292156c
+      internalID: 846618435
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_1_6
+      name: Attack1_21
       rect:
         serializedVersion: 2
         x: 768
@@ -593,16 +593,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: b9abf8a1b6b1728c0800000000000000
-      internalID: -4024217595211171173
+      spriteID: 6993f6e694379594eaa0a2df14016f6b
+      internalID: -1351432512
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_1_7
+      name: Attack1_22
       rect:
         serializedVersion: 2
         x: 896
@@ -615,16 +615,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 203e04a69ebc62c60800000000000000
-      internalID: 7793140408581677826
+      spriteID: 11aeec2d4ababc74a9a9e94bd94a1b9b
+      internalID: 1713674158
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_1_8
+      name: Attack1_23
       rect:
         serializedVersion: 2
         x: 1024
@@ -637,16 +637,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 7f466f745dbddf730800000000000000
-      internalID: 4034622550275679479
+      spriteID: 5f73700c64e273e4ba34a2002d4fff2c
+      internalID: -2095366094
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_1_9
+      name: Attack1_24
       rect:
         serializedVersion: 2
         x: 1152
@@ -659,16 +659,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 5ba5f0bfed687b980800000000000000
-      internalID: -8523195477522425163
+      spriteID: 49220229667871f46871518abfe540b9
+      internalID: -1117860553
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_1_10
+      name: Attack1_25
       rect:
         serializedVersion: 2
         x: 1280
@@ -681,16 +681,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 535600f665fdda5a0800000000000000
-      internalID: -6508300324158020299
+      spriteID: 5b307e1f98d13f54c83041a750ebe364
+      internalID: -1332951231
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_1_11
+      name: Attack1_26
       rect:
         serializedVersion: 2
         x: 1408
@@ -703,16 +703,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: d80adcab8d1bd2f20800000000000000
-      internalID: 3399568838139682957
+      spriteID: ca1107f987c723641a2d7bd8880ecc5d
+      internalID: 1968983897
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_1_12
+      name: Attack1_27
       rect:
         serializedVersion: 2
         x: 1536
@@ -725,16 +725,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 020ae5b7fd12d2b70800000000000000
-      internalID: 8875787684348338208
+      spriteID: 58bae570dd5b8734f834f1f52f39b73e
+      internalID: -513984395
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_1_13
+      name: Attack1_28
       rect:
         serializedVersion: 2
         x: 1664
@@ -747,16 +747,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 6ed38a43f8e04b760800000000000000
-      internalID: 7472613689941048806
+      spriteID: ad08ba2f748dc894aa6b7ad07b206835
+      internalID: 766596872
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_1_14
+      name: Attack1_29
       rect:
         serializedVersion: 2
         x: 1792
@@ -769,16 +769,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 5406bb8b26f17d950800000000000000
-      internalID: 6473677498234921029
+      spriteID: 77993e0b507d2734aade0f5a52855dbf
+      internalID: -29085495
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_2_0
+      name: Attack1_30
       rect:
         serializedVersion: 2
         x: 0
@@ -791,16 +791,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 898f8639aed7717c0800000000000000
-      internalID: -4100670489248597864
+      spriteID: 1cc93e10a0835994981ac6d04014ac58
+      internalID: -1346415762
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_2_1
+      name: Attack1_31
       rect:
         serializedVersion: 2
         x: 128
@@ -813,16 +813,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 32a7e86dc853f0060800000000000000
-      internalID: 6921810031303096867
+      spriteID: 9d58b20e5edd559449488cb58a3933b1
+      internalID: -868776884
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_2_2
+      name: Attack1_32
       rect:
         serializedVersion: 2
         x: 256
@@ -835,16 +835,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 7043a3e9a20987290800000000000000
-      internalID: -7892399834249153529
+      spriteID: 266b88a1cc5ac6c43abb32ab9d90d0ba
+      internalID: -1059746528
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_2_3
+      name: Attack1_33
       rect:
         serializedVersion: 2
         x: 384
@@ -857,16 +857,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 8783c608b2f775250800000000000000
-      internalID: 5933350858898815096
+      spriteID: be97bf02950da63408ef31b697ca2ee2
+      internalID: -1337554337
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_2_4
+      name: Attack1_34
       rect:
         serializedVersion: 2
         x: 512
@@ -879,16 +879,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 5c35f374747b36e00800000000000000
-      internalID: 1036873855991239621
+      spriteID: b09d755fae6b73b429f53319c6ccffcf
+      internalID: 1285819899
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_2_5
+      name: Attack1_35
       rect:
         serializedVersion: 2
         x: 640
@@ -901,16 +901,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 8d8cb85572565fe20800000000000000
-      internalID: 3383721914652149976
+      spriteID: 37e5e9d6af6bf214aaccb0c0b6b4fa33
+      internalID: -1613423252
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_2_6
+      name: Attack1_36
       rect:
         serializedVersion: 2
         x: 768
@@ -923,16 +923,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 9c0b9f0e48073dd10800000000000000
-      internalID: 2149185163198312649
+      spriteID: 9d22343c0a237104891e2d02405e8e75
+      internalID: 191649569
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_2_7
+      name: Attack1_37
       rect:
         serializedVersion: 2
         x: 896
@@ -945,16 +945,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 85dbaa6f194248110800000000000000
-      internalID: 1262174004897824088
+      spriteID: 4a80c0d7dcac92d458d94f3bed77e950
+      internalID: -1764050402
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_2_8
+      name: Attack1_38
       rect:
         serializedVersion: 2
         x: 1024
@@ -967,16 +967,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 3fe1aeb5604854310800000000000000
-      internalID: 1388661222960406259
+      spriteID: 37f4f1b8db6ed1a4982fbbd4fa6e4a43
+      internalID: 412203584
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_2_9
+      name: Attack1_39
       rect:
         serializedVersion: 2
         x: 1152
@@ -989,16 +989,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 5606b71a589c4c450800000000000000
-      internalID: 6108228570398285925
+      spriteID: 9913f7a22107e3345a0e97198a784491
+      internalID: -1164290210
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_2_10
+      name: Attack1_40
       rect:
         serializedVersion: 2
         x: 1280
@@ -1011,16 +1011,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 88777d4b4dab929d0800000000000000
-      internalID: -2798500270704199800
+      spriteID: c6ef5f4a414389c4381f593b5de0fc79
+      internalID: 2090847002
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_2_11
+      name: Attack1_41
       rect:
         serializedVersion: 2
         x: 1408
@@ -1033,16 +1033,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 8b92ba8c243f7ed00800000000000000
-      internalID: 1002036910273276344
+      spriteID: 97788fa52d745f84a95c3a422eb5a4a1
+      internalID: -2069679681
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_2_12
+      name: Attack1_42
       rect:
         serializedVersion: 2
         x: 1536
@@ -1055,16 +1055,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 7f2cabf18a1bf2c70800000000000000
-      internalID: 8948566320253420279
+      spriteID: 6debecaa9d39b554e950934043361bec
+      internalID: -702178507
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_2_13
+      name: Attack1_43
       rect:
         serializedVersion: 2
         x: 1664
@@ -1077,16 +1077,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 8358d05dab2e71d20800000000000000
-      internalID: 3249314948237329720
+      spriteID: e6af8dc9e25a60b44928547329a9f20f
+      internalID: 729114318
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_2_14
+      name: Attack1_44
       rect:
         serializedVersion: 2
         x: 1792
@@ -1099,16 +1099,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: aa98034fb41a45bc0800000000000000
-      internalID: -3795231238375044694
+      spriteID: 0b9611c52862c6941af821bdc9e33980
+      internalID: -398302349
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_3_0
+      name: Attack1_45
       rect:
         serializedVersion: 2
         x: 0
@@ -1121,16 +1121,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e27c4c64ff1923f60800000000000000
-      internalID: 8012627212635522862
+      spriteID: 2772b554df8406e4bb463fcc7d00f4e6
+      internalID: -852243225
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_3_1
+      name: Attack1_46
       rect:
         serializedVersion: 2
         x: 128
@@ -1143,16 +1143,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 857b7c35746137a00800000000000000
-      internalID: 752970058305091416
+      spriteID: 84bdbd22fc6deea4c8dc568bc31363f5
+      internalID: -949823881
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_3_2
+      name: Attack1_47
       rect:
         serializedVersion: 2
         x: 256
@@ -1165,16 +1165,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: efcafd55bda2daa50800000000000000
-      internalID: 6533925755911384318
+      spriteID: bfcec0080e4174e46a2667d611caa872
+      internalID: 312324448
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_3_3
+      name: Attack1_48
       rect:
         serializedVersion: 2
         x: 384
@@ -1187,16 +1187,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: bf1a980669af74ee0800000000000000
-      internalID: -1276776445564575237
+      spriteID: 5fbc01a517e75ec41b84ffccd5b7618c
+      internalID: -2094236000
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_3_4
+      name: Attack1_49
       rect:
         serializedVersion: 2
         x: 512
@@ -1209,16 +1209,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 2927766cf8ad53bd0800000000000000
-      internalID: -2650972494593822062
+      spriteID: 17a9c4077936bb44898e92555fa9085d
+      internalID: -770591737
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_3_5
+      name: Attack1_50
       rect:
         serializedVersion: 2
         x: 640
@@ -1231,16 +1231,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 4c0d65be86c0d4be0800000000000000
-      internalID: -1491522256825298748
+      spriteID: b6bd5a96b057d5640815159084740202
+      internalID: -399825588
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_3_6
+      name: Attack1_51
       rect:
         serializedVersion: 2
         x: 768
@@ -1253,16 +1253,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 9578b06e2ca1d8270800000000000000
-      internalID: 8254283116425480025
+      spriteID: 66467ac1aa368c144aae8c89fd9d8afa
+      internalID: -965319153
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_3_7
+      name: Attack1_52
       rect:
         serializedVersion: 2
         x: 896
@@ -1275,16 +1275,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 20578d5584580e690800000000000000
-      internalID: -7574908027512785662
+      spriteID: 21ce0f44fac99ed468126b0bc428eb1f
+      internalID: -1834552809
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_3_8
+      name: Attack1_53
       rect:
         serializedVersion: 2
         x: 1024
@@ -1297,16 +1297,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 023411117a57733f0800000000000000
-      internalID: -921138238367644896
+      spriteID: ed037f1078fa23d439726654a18a0817
+      internalID: 2119568732
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_3_9
+      name: Attack1_54
       rect:
         serializedVersion: 2
         x: 1152
@@ -1319,16 +1319,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 048508011f0fb2440800000000000000
-      internalID: 4912284736732289088
+      spriteID: 6497ff22c8d9c0c48b3044f01a03a6d9
+      internalID: 1143625627
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_3_10
+      name: Attack1_55
       rect:
         serializedVersion: 2
         x: 1280
@@ -1341,16 +1341,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 4d68faa40d6066970800000000000000
-      internalID: 8747686817889748692
+      spriteID: 3aaa9f7ed28521c4580cff5dfc472103
+      internalID: -79199372
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_3_11
+      name: Attack1_56
       rect:
         serializedVersion: 2
         x: 1408
@@ -1363,16 +1363,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: a35b83140ae32ae50800000000000000
-      internalID: 6819081643802277178
+      spriteID: 2cff740110705ab44a73a75e62d3ce51
+      internalID: -19244455
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_3_12
+      name: Attack1_57
       rect:
         serializedVersion: 2
         x: 1536
@@ -1385,16 +1385,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: eca1bf55a546a1930800000000000000
-      internalID: 4114711548708723406
+      spriteID: 93deb3f284ba39d4191f0984fd803b3d
+      internalID: -1726411097
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_3_13
+      name: Attack1_58
       rect:
         serializedVersion: 2
         x: 1664
@@ -1407,16 +1407,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: d21ade908887babc0800000000000000
-      internalID: -3770787737315204819
+      spriteID: d14905c11443fbc42bb378644c29e9eb
+      internalID: -1538597338
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_3_14
+      name: Attack1_59
       rect:
         serializedVersion: 2
         x: 1792
@@ -1429,16 +1429,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: b05dd994878459bf0800000000000000
-      internalID: -318268517191396085
+      spriteID: 82eea393ab5cf6040a295f72e2b278bb
+      internalID: 1275438476
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_4_0
+      name: Attack1_60
       rect:
         serializedVersion: 2
         x: 0
@@ -1451,16 +1451,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 122e3b2919c98fd90800000000000000
-      internalID: -7063723866485169631
+      spriteID: 0a34995db99d944408727043855a15bd
+      internalID: 870631851
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_4_1
+      name: Attack1_61
       rect:
         serializedVersion: 2
         x: 128
@@ -1473,16 +1473,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 03f7e5f1fecffd0b0800000000000000
-      internalID: -5701560499274088656
+      spriteID: d78a0dd77d3306a4b9b015d01b6e3bf6
+      internalID: -1722103944
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_4_2
+      name: Attack1_62
       rect:
         serializedVersion: 2
         x: 256
@@ -1495,16 +1495,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 1134a9286944a7e50800000000000000
-      internalID: 6807829199950856977
+      spriteID: 2bed75b1113f35444aabd889f478abfb
+      internalID: -1956383248
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_4_3
+      name: Attack1_63
       rect:
         serializedVersion: 2
         x: 384
@@ -1517,16 +1517,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 91a5aac3e68e44c30800000000000000
-      internalID: 4342851500853844505
+      spriteID: 413b697dbb6023c46b05a3b2e2c3fdff
+      internalID: -1542567313
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_4_4
+      name: Attack1_64
       rect:
         serializedVersion: 2
         x: 512
@@ -1539,16 +1539,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 16d0d3ee118682ed0800000000000000
-      internalID: -2438584772000412319
+      spriteID: 53939a49c28cc58449948a437084b496
+      internalID: -408727794
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_4_5
+      name: Attack1_65
       rect:
         serializedVersion: 2
         x: 640
@@ -1561,16 +1561,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 4c329287c8c5efc40800000000000000
-      internalID: 5547973549348168644
+      spriteID: c9fffe96582c7f748a95c203a36ef4b8
+      internalID: -167767837
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_4_6
+      name: Attack1_66
       rect:
         serializedVersion: 2
         x: 768
@@ -1583,16 +1583,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 666929b6766bed810800000000000000
-      internalID: 1792070257042691686
+      spriteID: 41d69b6881bb07c47acd02101eead57b
+      internalID: -1657762258
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_4_7
+      name: Attack1_67
       rect:
         serializedVersion: 2
         x: 896
@@ -1605,16 +1605,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: bd44a09ab4affaab0800000000000000
-      internalID: -4994498258865077029
+      spriteID: 16adc6e2eb3e4224f95e3750ec1a3fff
+      internalID: 2104818246
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_4_8
+      name: Attack1_68
       rect:
         serializedVersion: 2
         x: 1024
@@ -1627,16 +1627,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: eb96fb51e57bd81d0800000000000000
-      internalID: -3346817333346735682
+      spriteID: dcd97aca2c19c5a48b48b8c3040a1f44
+      internalID: 1042360555
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_4_9
+      name: Attack1_69
       rect:
         serializedVersion: 2
         x: 1152
@@ -1649,16 +1649,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 889c014d5b91a0110800000000000000
-      internalID: 1227822117149526408
+      spriteID: f263d2bb1effe764d8f5a7bd9603aa36
+      internalID: -1682291390
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_4_10
+      name: Attack1_70
       rect:
         serializedVersion: 2
         x: 1280
@@ -1671,16 +1671,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: ccd4f0cf569959e80800000000000000
-      internalID: -8172457285494288948
+      spriteID: 55abded404d29fa4cba2c3011696ad50
+      internalID: -1423668980
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_4_11
+      name: Attack1_71
       rect:
         serializedVersion: 2
         x: 1408
@@ -1693,16 +1693,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 63cff7c675c4de800800000000000000
-      internalID: 643254260150041654
+      spriteID: 8b4cf17ef47f754428fa2e2b1c7b94ec
+      internalID: 325128788
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_4_12
+      name: Attack1_72
       rect:
         serializedVersion: 2
         x: 1536
@@ -1715,16 +1715,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 7c02535cfbcf5ead0800000000000000
-      internalID: -2673452903196974905
+      spriteID: 04ff26b50744579498628c1d61f47e12
+      internalID: 2014487347
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_4_13
+      name: Attack1_73
       rect:
         serializedVersion: 2
         x: 1664
@@ -1737,16 +1737,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: bd1350a10cc4a1c90800000000000000
-      internalID: -7198356666444336677
+      spriteID: d0fc1aa786c1ec344bb244a0e0c643d8
+      internalID: -816947285
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_4_14
+      name: Attack1_74
       rect:
         serializedVersion: 2
         x: 1792
@@ -1759,16 +1759,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 4462c7799cb589bc0800000000000000
-      internalID: -3776167366162110908
+      spriteID: 4543c8a4dbad9ea40841b553db407d6e
+      internalID: 9475420
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_5_0
+      name: Attack1_75
       rect:
         serializedVersion: 2
         x: 0
@@ -1781,16 +1781,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 7af2c32ebec4a7820800000000000000
-      internalID: 2916728284672438183
+      spriteID: 55ad017a90118e142a88efdcba3a59d1
+      internalID: 360263225
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_5_1
+      name: Attack1_76
       rect:
         serializedVersion: 2
         x: 128
@@ -1803,16 +1803,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 333f2c3e397f81870800000000000000
-      internalID: 8653938898545865523
+      spriteID: be941c362202af8438b5127b1c99d892
+      internalID: 581870627
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_5_2
+      name: Attack1_77
       rect:
         serializedVersion: 2
         x: 256
@@ -1825,16 +1825,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: f4eec4a2e860b4080800000000000000
-      internalID: -9202254205936669105
+      spriteID: 0b38b0febd0aa4e46abf1a88e388ce5f
+      internalID: -1946541109
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_5_3
+      name: Attack1_78
       rect:
         serializedVersion: 2
         x: 384
@@ -1847,16 +1847,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 4913c41da38afbc20800000000000000
-      internalID: 3224480828793565588
+      spriteID: e9f99b9a7ff52bb4b96e71946e0a6cca
+      internalID: 1327900680
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_5_4
+      name: Attack1_79
       rect:
         serializedVersion: 2
         x: 512
@@ -1869,16 +1869,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e726672719543bd40800000000000000
-      internalID: 5598895252744594046
+      spriteID: e7c48d87a7fe8ac468ec7e5782fd1516
+      internalID: -660855606
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_5_5
+      name: Attack1_80
       rect:
         serializedVersion: 2
         x: 640
@@ -1891,16 +1891,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 957277a1e0e294310800000000000000
-      internalID: 1389692598128944985
+      spriteID: 00a8c4c7a5458654493d65e4beea8e5b
+      internalID: -2024909403
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_5_6
+      name: Attack1_81
       rect:
         serializedVersion: 2
         x: 768
@@ -1913,16 +1913,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: cc085a6e5ad938cd0800000000000000
-      internalID: -2557026827551538996
+      spriteID: d697cc10a770d9e4ca40e0f005a1a8fa
+      internalID: 1650955887
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_5_7
+      name: Attack1_82
       rect:
         serializedVersion: 2
         x: 896
@@ -1935,16 +1935,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: ebc2d00dc828619c0800000000000000
-      internalID: -3956831681300845378
+      spriteID: 6fcfbf31f8e090b459201c1e2cd76125
+      internalID: 1990251978
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_5_8
+      name: Attack1_83
       rect:
         serializedVersion: 2
         x: 1024
@@ -1957,16 +1957,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 7a013d4d6cf64b610800000000000000
-      internalID: 1636055464407142567
+      spriteID: 86a18b2b0a5d7cb42993083354ba2c3a
+      internalID: 1892789463
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_5_9
+      name: Attack1_84
       rect:
         serializedVersion: 2
         x: 1152
@@ -1979,16 +1979,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: a2f30d55d4e9cec40800000000000000
-      internalID: 5542979296375619370
+      spriteID: 99f3c89d5447e9a4192cffc81b355de6
+      internalID: -333415060
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_5_10
+      name: Attack1_85
       rect:
         serializedVersion: 2
         x: 1280
@@ -2001,16 +2001,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 7137027b1cc6e4380800000000000000
-      internalID: -8985124627300715753
+      spriteID: ae5832b3d4cb0504fa4e30a484e54383
+      internalID: 186932244
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_5_11
+      name: Attack1_86
       rect:
         serializedVersion: 2
         x: 1408
@@ -2023,16 +2023,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: c7c475b8e6b9239b0800000000000000
-      internalID: -5101844528770888580
+      spriteID: bce22f40930ef554dab4a7a7d56e3894
+      internalID: -56978582
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_5_12
+      name: Attack1_87
       rect:
         serializedVersion: 2
         x: 1536
@@ -2045,16 +2045,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: ac0ce316fac1b6620800000000000000
-      internalID: 2768337935525658826
+      spriteID: 547dea1edae3d1e46ad13b5c3fae282e
+      internalID: -682049119
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_5_13
+      name: Attack1_88
       rect:
         serializedVersion: 2
         x: 1664
@@ -2067,16 +2067,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e07d032377d3880e0800000000000000
-      internalID: -2267494830228580594
+      spriteID: 213f514bc660bb347a1dc43ff457174b
+      internalID: 778398106
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_5_14
+      name: Attack1_89
       rect:
         serializedVersion: 2
         x: 1792
@@ -2089,16 +2089,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 97b05e420b4d57350800000000000000
-      internalID: 6013946730421488505
+      spriteID: 2bbfd08b68fa82148b05eb61a26bc959
+      internalID: 1572100478
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_6_0
+      name: Attack1_90
       rect:
         serializedVersion: 2
         x: 0
@@ -2111,16 +2111,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 62f0044caaf05e8b0800000000000000
-      internalID: -5123671774952681690
+      spriteID: b13f8fd132a8aae4ab1de9fec968e30c
+      internalID: 1007435106
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_6_1
+      name: Attack1_91
       rect:
         serializedVersion: 2
         x: 128
@@ -2133,16 +2133,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 69a179149edc34150800000000000000
-      internalID: 5855750342223272598
+      spriteID: bd6e63924deacc94aaba6f9a73cd6412
+      internalID: 547910422
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_6_2
+      name: Attack1_92
       rect:
         serializedVersion: 2
         x: 256
@@ -2155,16 +2155,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 54c2adfa3cd6bcc80800000000000000
-      internalID: -8301420800891016123
+      spriteID: c69ec1371d21ead41b7f2a61b6a347a7
+      internalID: -13177869
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_6_3
+      name: Attack1_93
       rect:
         serializedVersion: 2
         x: 384
@@ -2177,16 +2177,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 3c39b896a914a7a40800000000000000
-      internalID: 5366674037416891331
+      spriteID: 8a2fa07540fa72e43863ef97269a21f2
+      internalID: 909086705
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_6_4
+      name: Attack1_94
       rect:
         serializedVersion: 2
         x: 512
@@ -2199,16 +2199,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 1a4d6915c686008d0800000000000000
-      internalID: -2882188947082521439
+      spriteID: c4e11f0f97337374fbe21a62b06fceb2
+      internalID: -2130415411
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_6_5
+      name: Attack1_95
       rect:
         serializedVersion: 2
         x: 640
@@ -2221,16 +2221,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: dd620a985127fc130800000000000000
-      internalID: 3589212864866428637
+      spriteID: 1f2be85a086ff54479ee31a10db3dc31
+      internalID: 434148710
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_6_6
+      name: Attack1_96
       rect:
         serializedVersion: 2
         x: 768
@@ -2243,16 +2243,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: c831c369209868b10800000000000000
-      internalID: 1983423330106741644
+      spriteID: 21dda9a11ff47ae4bb21c04b70f8279e
+      internalID: 1985012243
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_6_7
+      name: Attack1_97
       rect:
         serializedVersion: 2
         x: 896
@@ -2265,16 +2265,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: dc036a3e8a3a011d0800000000000000
-      internalID: -3382023374386089779
+      spriteID: e782958a0601aeb458146ae43b25fd7e
+      internalID: 2101337468
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_6_8
+      name: Attack1_98
       rect:
         serializedVersion: 2
         x: 1024
@@ -2287,16 +2287,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 3e54b1db379a8fbb0800000000000000
-      internalID: -4901981879833770525
+      spriteID: 83ee7a6e244c3df47b3949064b4a52fe
+      internalID: 1765415189
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_6_9
+      name: Attack1_99
       rect:
         serializedVersion: 2
         x: 1152
@@ -2309,16 +2309,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 5abd218e32b118520800000000000000
-      internalID: 2702471092430363557
+      spriteID: ea159489b00e79e459efd297ea028ec3
+      internalID: -1662135662
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_6_10
+      name: Attack1_100
       rect:
         serializedVersion: 2
         x: 1280
@@ -2331,16 +2331,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: d70d2731ec7cbd050800000000000000
-      internalID: 5826470230837350525
+      spriteID: 6ad073500e73a75469928054832fece4
+      internalID: -1025755624
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_6_11
+      name: Attack1_101
       rect:
         serializedVersion: 2
         x: 1408
@@ -2353,16 +2353,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 6cb5a4c80ea27dbe0800000000000000
-      internalID: -1452645210888971322
+      spriteID: 16629ce8f247c814481c5f8e2f48d0c0
+      internalID: -273365068
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_6_12
+      name: Attack1_102
       rect:
         serializedVersion: 2
         x: 1536
@@ -2375,16 +2375,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e2338a28dbadd66f0800000000000000
-      internalID: -689654660442082514
+      spriteID: 3181c2ca2a914bf4399c591d4754ae11
+      internalID: -330921298
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_6_13
+      name: Attack1_103
       rect:
         serializedVersion: 2
         x: 1664
@@ -2397,16 +2397,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 83ec8e37e7215d0b0800000000000000
-      internalID: -5704633018675048904
+      spriteID: fe99aa032bf88364b9679c756e357af3
+      internalID: -1025526552
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_6_14
+      name: Attack1_104
       rect:
         serializedVersion: 2
         x: 1792
@@ -2419,16 +2419,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 4cf0e187a06f4a0f0800000000000000
-      internalID: -1106489083600957500
+      spriteID: 9b06d4be74067924aadaa9730d57ac48
+      internalID: -1167921536
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_7_0
+      name: Attack1_105
       rect:
         serializedVersion: 2
         x: 0
@@ -2441,16 +2441,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: cc9ddb01286d6e5c0800000000000000
-      internalID: -4186422949479327284
+      spriteID: 5e64944917ad97546a6dc588a35488b2
+      internalID: -593021436
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_7_1
+      name: Attack1_106
       rect:
         serializedVersion: 2
         x: 128
@@ -2463,16 +2463,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 38df0a4cc26c14100800000000000000
-      internalID: 90571363103866243
+      spriteID: caa38da334c737340959b573a3710c00
+      internalID: 1074557245
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_7_2
+      name: Attack1_107
       rect:
         serializedVersion: 2
         x: 256
@@ -2485,16 +2485,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 892b20a3ff840b330800000000000000
-      internalID: 3724557152862515864
+      spriteID: aba0e9e918546a44492a9829649b30e4
+      internalID: -1922859615
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_7_3
+      name: Attack1_108
       rect:
         serializedVersion: 2
         x: 384
@@ -2507,16 +2507,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 2de9a18f630e452b0800000000000000
-      internalID: -5596601910219333934
+      spriteID: f68dd12e6305b0b49b7f1bddfbccf88c
+      internalID: 1154308535
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_7_4
+      name: Attack1_109
       rect:
         serializedVersion: 2
         x: 512
@@ -2529,16 +2529,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 9cd3ac85fda406420800000000000000
-      internalID: 2621177306257440201
+      spriteID: 571b075ff21b65c418c7926581551097
+      internalID: 1545615107
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_7_5
+      name: Attack1_110
       rect:
         serializedVersion: 2
         x: 640
@@ -2551,16 +2551,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 10e8f155a1bce5cb0800000000000000
-      internalID: -4873234432810578431
+      spriteID: c908eef43d1485447b925c95ae202e2d
+      internalID: 1737792734
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_7_6
+      name: Attack1_111
       rect:
         serializedVersion: 2
         x: 768
@@ -2573,16 +2573,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: aea550c1f3adac6d0800000000000000
-      internalID: -2969321039709512982
+      spriteID: b82689dbfcaeff9499bfadde220e70ab
+      internalID: 1396438439
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_7_7
+      name: Attack1_112
       rect:
         serializedVersion: 2
         x: 896
@@ -2595,16 +2595,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 70f2b34d76a17a740800000000000000
-      internalID: 5163124531048165127
+      spriteID: ba1708eebef2e2b4f8e142b280432fcc
+      internalID: 254616759
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_7_8
+      name: Attack1_113
       rect:
         serializedVersion: 2
         x: 1024
@@ -2617,16 +2617,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 54d93e882431a7fe0800000000000000
-      internalID: -1190617975000687291
+      spriteID: c424706f583e8c84eb6842b2ced7ef3d
+      internalID: -1507648493
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_7_9
+      name: Attack1_114
       rect:
         serializedVersion: 2
         x: 1152
@@ -2639,16 +2639,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 91e7b98dbd3318f60800000000000000
-      internalID: 8034760229530598937
+      spriteID: 0cf9e1f2124420b4684afb678da6b4bc
+      internalID: -1627332809
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_7_10
+      name: Attack1_115
       rect:
         serializedVersion: 2
         x: 1280
@@ -2661,16 +2661,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 5fb12e302c7b54820800000000000000
-      internalID: 2901927578826841077
+      spriteID: aa7a811ff66b450478c82d85bd18fdf0
+      internalID: 497398349
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_7_11
+      name: Attack1_116
       rect:
         serializedVersion: 2
         x: 1408
@@ -2683,16 +2683,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 74c11591aa4b56c10800000000000000
-      internalID: 2046240248371944519
+      spriteID: 0b8c534a7683b354ca9442e82421ffd4
+      internalID: -2062841319
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_7_12
+      name: Attack1_117
       rect:
         serializedVersion: 2
         x: 1536
@@ -2705,16 +2705,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: dee35c5b7c5b100f0800000000000000
-      internalID: -1152440160277414163
+      spriteID: b1d63d7083156514b97a02cfa2fc1ac9
+      internalID: 648705290
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_7_13
+      name: Attack1_118
       rect:
         serializedVersion: 2
         x: 1664
@@ -2727,16 +2727,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 4b847d2f50a3a5240800000000000000
-      internalID: 4781197751630645428
+      spriteID: d2d35da0182b35f418e17e5efcb36f58
+      internalID: -1275720870
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack1_7_14
+      name: Attack1_119
       rect:
         serializedVersion: 2
         x: 1792
@@ -2749,10 +2749,10 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: db1a5326a31a6e890800000000000000
-      internalID: -7429073263173197379
+      spriteID: 30b1edd86562f7641afa6b42682fa880
+      internalID: 2082783978
       vertices: []
       indices: 
       edges: []
@@ -2771,126 +2771,126 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Attack1_0_0: -3665482760552440089
-      Attack1_0_1: -7345491621857654557
-      Attack1_0_10: -1978335224154950055
-      Attack1_0_11: -914373926070364659
-      Attack1_0_12: 2134579146672889007
-      Attack1_0_13: 7562980105222480427
-      Attack1_0_14: 2113972025731122091
-      Attack1_0_2: -6975848486000224439
-      Attack1_0_3: 913291400579421173
-      Attack1_0_4: -453644621570897082
-      Attack1_0_5: 1968139155323349348
-      Attack1_0_6: -8086581253907622326
-      Attack1_0_7: 4841685649304901909
-      Attack1_0_8: 8355345986448400978
-      Attack1_0_9: 8984302268023027007
-      Attack1_1_0: -8874193556188241206
-      Attack1_1_1: -702094729003306309
-      Attack1_1_10: -6508300324158020299
-      Attack1_1_11: 3399568838139682957
-      Attack1_1_12: 8875787684348338208
-      Attack1_1_13: 7472613689941048806
-      Attack1_1_14: 6473677498234921029
-      Attack1_1_2: 4024859825397047243
-      Attack1_1_3: 3105552626443311593
-      Attack1_1_4: -8727229092769802950
-      Attack1_1_5: -9115794418842272079
-      Attack1_1_6: -4024217595211171173
-      Attack1_1_7: 7793140408581677826
-      Attack1_1_8: 4034622550275679479
-      Attack1_1_9: -8523195477522425163
-      Attack1_2_0: -4100670489248597864
-      Attack1_2_1: 6921810031303096867
-      Attack1_2_10: -2798500270704199800
-      Attack1_2_11: 1002036910273276344
-      Attack1_2_12: 8948566320253420279
-      Attack1_2_13: 3249314948237329720
-      Attack1_2_14: -3795231238375044694
-      Attack1_2_2: -7892399834249153529
-      Attack1_2_3: 5933350858898815096
-      Attack1_2_4: 1036873855991239621
-      Attack1_2_5: 3383721914652149976
-      Attack1_2_6: 2149185163198312649
-      Attack1_2_7: 1262174004897824088
-      Attack1_2_8: 1388661222960406259
-      Attack1_2_9: 6108228570398285925
-      Attack1_3_0: 8012627212635522862
-      Attack1_3_1: 752970058305091416
-      Attack1_3_10: 8747686817889748692
-      Attack1_3_11: 6819081643802277178
-      Attack1_3_12: 4114711548708723406
-      Attack1_3_13: -3770787737315204819
-      Attack1_3_14: -318268517191396085
-      Attack1_3_2: 6533925755911384318
-      Attack1_3_3: -1276776445564575237
-      Attack1_3_4: -2650972494593822062
-      Attack1_3_5: -1491522256825298748
-      Attack1_3_6: 8254283116425480025
-      Attack1_3_7: -7574908027512785662
-      Attack1_3_8: -921138238367644896
-      Attack1_3_9: 4912284736732289088
-      Attack1_4_0: -7063723866485169631
-      Attack1_4_1: -5701560499274088656
-      Attack1_4_10: -8172457285494288948
-      Attack1_4_11: 643254260150041654
-      Attack1_4_12: -2673452903196974905
-      Attack1_4_13: -7198356666444336677
-      Attack1_4_14: -3776167366162110908
-      Attack1_4_2: 6807829199950856977
-      Attack1_4_3: 4342851500853844505
-      Attack1_4_4: -2438584772000412319
-      Attack1_4_5: 5547973549348168644
-      Attack1_4_6: 1792070257042691686
-      Attack1_4_7: -4994498258865077029
-      Attack1_4_8: -3346817333346735682
-      Attack1_4_9: 1227822117149526408
-      Attack1_5_0: 2916728284672438183
-      Attack1_5_1: 8653938898545865523
-      Attack1_5_10: -8985124627300715753
-      Attack1_5_11: -5101844528770888580
-      Attack1_5_12: 2768337935525658826
-      Attack1_5_13: -2267494830228580594
-      Attack1_5_14: 6013946730421488505
-      Attack1_5_2: -9202254205936669105
-      Attack1_5_3: 3224480828793565588
-      Attack1_5_4: 5598895252744594046
-      Attack1_5_5: 1389692598128944985
-      Attack1_5_6: -2557026827551538996
-      Attack1_5_7: -3956831681300845378
-      Attack1_5_8: 1636055464407142567
-      Attack1_5_9: 5542979296375619370
-      Attack1_6_0: -5123671774952681690
-      Attack1_6_1: 5855750342223272598
-      Attack1_6_10: 5826470230837350525
-      Attack1_6_11: -1452645210888971322
-      Attack1_6_12: -689654660442082514
-      Attack1_6_13: -5704633018675048904
-      Attack1_6_14: -1106489083600957500
-      Attack1_6_2: -8301420800891016123
-      Attack1_6_3: 5366674037416891331
-      Attack1_6_4: -2882188947082521439
-      Attack1_6_5: 3589212864866428637
-      Attack1_6_6: 1983423330106741644
-      Attack1_6_7: -3382023374386089779
-      Attack1_6_8: -4901981879833770525
-      Attack1_6_9: 2702471092430363557
-      Attack1_7_0: -4186422949479327284
-      Attack1_7_1: 90571363103866243
-      Attack1_7_10: 2901927578826841077
-      Attack1_7_11: 2046240248371944519
-      Attack1_7_12: -1152440160277414163
-      Attack1_7_13: 4781197751630645428
-      Attack1_7_14: -7429073263173197379
-      Attack1_7_2: 3724557152862515864
-      Attack1_7_3: -5596601910219333934
-      Attack1_7_4: 2621177306257440201
-      Attack1_7_5: -4873234432810578431
-      Attack1_7_6: -2969321039709512982
-      Attack1_7_7: 5163124531048165127
-      Attack1_7_8: -1190617975000687291
-      Attack1_7_9: 8034760229530598937
+      Attack1_0: -2138021575
+      Attack1_1: 1090196754
+      Attack1_10: -2021211199
+      Attack1_100: -1025755624
+      Attack1_101: -273365068
+      Attack1_102: -330921298
+      Attack1_103: -1025526552
+      Attack1_104: -1167921536
+      Attack1_105: -593021436
+      Attack1_106: 1074557245
+      Attack1_107: -1922859615
+      Attack1_108: 1154308535
+      Attack1_109: 1545615107
+      Attack1_11: -821803311
+      Attack1_110: 1737792734
+      Attack1_111: 1396438439
+      Attack1_112: 254616759
+      Attack1_113: -1507648493
+      Attack1_114: -1627332809
+      Attack1_115: 497398349
+      Attack1_116: -2062841319
+      Attack1_117: 648705290
+      Attack1_118: -1275720870
+      Attack1_119: 2082783978
+      Attack1_12: 1479134285
+      Attack1_13: 593358398
+      Attack1_14: -1833378686
+      Attack1_15: -1189388820
+      Attack1_16: 516451157
+      Attack1_17: 884942860
+      Attack1_18: 734745726
+      Attack1_19: -300266010
+      Attack1_2: 2094088556
+      Attack1_20: 846618435
+      Attack1_21: -1351432512
+      Attack1_22: 1713674158
+      Attack1_23: -2095366094
+      Attack1_24: -1117860553
+      Attack1_25: -1332951231
+      Attack1_26: 1968983897
+      Attack1_27: -513984395
+      Attack1_28: 766596872
+      Attack1_29: -29085495
+      Attack1_3: 838276950
+      Attack1_30: -1346415762
+      Attack1_31: -868776884
+      Attack1_32: -1059746528
+      Attack1_33: -1337554337
+      Attack1_34: 1285819899
+      Attack1_35: -1613423252
+      Attack1_36: 191649569
+      Attack1_37: -1764050402
+      Attack1_38: 412203584
+      Attack1_39: -1164290210
+      Attack1_4: -2082970575
+      Attack1_40: 2090847002
+      Attack1_41: -2069679681
+      Attack1_42: -702178507
+      Attack1_43: 729114318
+      Attack1_44: -398302349
+      Attack1_45: -852243225
+      Attack1_46: -949823881
+      Attack1_47: 312324448
+      Attack1_48: -2094236000
+      Attack1_49: -770591737
+      Attack1_5: -378865914
+      Attack1_50: -399825588
+      Attack1_51: -965319153
+      Attack1_52: -1834552809
+      Attack1_53: 2119568732
+      Attack1_54: 1143625627
+      Attack1_55: -79199372
+      Attack1_56: -19244455
+      Attack1_57: -1726411097
+      Attack1_58: -1538597338
+      Attack1_59: 1275438476
+      Attack1_6: 2064738858
+      Attack1_60: 870631851
+      Attack1_61: -1722103944
+      Attack1_62: -1956383248
+      Attack1_63: -1542567313
+      Attack1_64: -408727794
+      Attack1_65: -167767837
+      Attack1_66: -1657762258
+      Attack1_67: 2104818246
+      Attack1_68: 1042360555
+      Attack1_69: -1682291390
+      Attack1_7: -584021511
+      Attack1_70: -1423668980
+      Attack1_71: 325128788
+      Attack1_72: 2014487347
+      Attack1_73: -816947285
+      Attack1_74: 9475420
+      Attack1_75: 360263225
+      Attack1_76: 581870627
+      Attack1_77: -1946541109
+      Attack1_78: 1327900680
+      Attack1_79: -660855606
+      Attack1_8: -1408849361
+      Attack1_80: -2024909403
+      Attack1_81: 1650955887
+      Attack1_82: 1990251978
+      Attack1_83: 1892789463
+      Attack1_84: -333415060
+      Attack1_85: 186932244
+      Attack1_86: -56978582
+      Attack1_87: -682049119
+      Attack1_88: 778398106
+      Attack1_89: 1572100478
+      Attack1_9: -1285473387
+      Attack1_90: 1007435106
+      Attack1_91: 547910422
+      Attack1_92: -13177869
+      Attack1_93: 909086705
+      Attack1_94: -2130415411
+      Attack1_95: 434148710
+      Attack1_96: 1985012243
+      Attack1_97: 2101337468
+      Attack1_98: 1765415189
+      Attack1_99: -1662135662
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
