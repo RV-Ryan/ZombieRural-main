@@ -49,6 +49,7 @@ Enviar pelo Google Classroom um arquivo de texto contendo:
 3. Link do vídeo de gameplay no YouTube.
 
 ## Feitos por Brunno Ryan & Caio Cesar
+Link jogável PLAY UNITY - https://play.unity.com/en/games/7ad1adc2-952d-4f5f-819e-39a0d6af7238/invasao-zumbi-em-chapada-diamantina
 
 ## 📚 Referência
 
