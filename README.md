@@ -16,39 +16,17 @@ Após uma misteriosa infecção transformar grande parte da população em zumbi
 - Tela inicial com seleção do personagem e instruções.
 - Tela final com pontuação e resultado da partida.
 
-**Objetivo:** atravessar o cenário da esquerda para a direita, sobreviver aos ataques e derrotar a horda final de zumbis para alcançar o refúgio.
+**Objetivo:** atravessar o cenário da esquerda para a direita, rumo a nordeste, sobreviver aos ataques e derrotar a horda final de zumbis para alcançar o refúgio.
 
 ## 🛠️ Tecnologias
 
-- **Engine:** Unity 2022.3.27f1 ou 6000.3.0f1
+- **Engine:** Unity 6000.0.84f1
 - **Linguagem:** C#
 - **Estilo:** 2D Top-Down
 - **Recursos:** Sprites, Prefabs, Física 2D, Animações e Partículas
 
-## 📊 Critérios de avaliação
-
-| Critério | Peso |
-|---|---:|
-| Programação e física dos elementos | 70% |
-| Organização visual da cena | 10% |
-| Game Design e jogabilidade | 20% |
-| **Total** | **100%** |
-
-A ausência ou implementação parcial de cada requisito essencial poderá resultar em desconto de **1 ponto** na nota final.
-
-## 📦 Entrega
-
-A atividade poderá ser desenvolvida **individualmente ou em dupla**.
-
-**Prazo do Upload via Classroom:** 30/11/2026, até as 12h.
-
-Enviar pelo Google Classroom um arquivo de texto contendo:
-
-1. Link do jogo no Unity Play.
-2. Link do repositório GitHub com o código-fonte.
-3. Link do vídeo de gameplay no YouTube.
-
 ## Feitos por Brunno Ryan & Caio Cesar
+Link jogável PLAY UNITY - https://play.unity.com/en/games/7ad1adc2-952d-4f5f-819e-39a0d6af7238/invasao-zumbi-em-chapada-diamantina
 
 ## 📚 Referência
 
