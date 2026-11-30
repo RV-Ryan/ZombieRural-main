@@ -24,10 +24,11 @@ public class GameFlowManager : MonoBehaviour
     [Header("Telas de Fim de Jogo")]
     public GameObject telaGameOver;
     public TextMeshProUGUI textoMotivoDerrota;
-    public TextMeshProUGUI textoPontuacaoDerrota; // NOVO: Arraste o texto de pontuação da tela de Game Over aqui!
+    public TextMeshProUGUI textoPontuacaoDerrota; 
     public GameObject telaVitoria;
     public TextMeshProUGUI textoPontuacaoVitoria;
 
+    [Header("Zombies")]
     private int zumbisMortosTotais = 0;
     private int zumbisMortosNaHordaFinal = 0;
     private bool hordaFinalAtiva = false;
@@ -42,8 +43,9 @@ public class GameFlowManager : MonoBehaviour
         spawner = FindFirstObjectByType<ZumbiSpawner>();
         ConfigurarInterfaceInicial();
     }
-
+    
     void Update()
+    // Cronômetro
     {
         if (jogoEncerrado || Time.timeScale == 0f) return;
 
@@ -71,7 +73,6 @@ public class GameFlowManager : MonoBehaviour
 
     void UpdateTextoCronometro(bool forcarZerar)
     {
-        // Suporte para o nome antigo por precaução
         AtualizarTextoCronometro(forcarZerar);
     }
 
@@ -91,6 +92,7 @@ public class GameFlowManager : MonoBehaviour
     }
 
     public void RegistrarZumbiMorto()
+    // Horda final e Helicóptero
     {
         if (jogoEncerrado) return;
 
@@ -146,6 +148,7 @@ public class GameFlowManager : MonoBehaviour
     }
 
     IEnumerator SumirTextoDepoisDeTempo(float tempo)
+    // Não deixar a mensagem presa na tela do jogador
     {
         yield return new WaitForSeconds(tempo);
         if (textoAvisoHorda != null) textoAvisoHorda.gameObject.SetActive(false);
@@ -159,7 +162,7 @@ public class GameFlowManager : MonoBehaviour
         if (telaGameOver != null) telaGameOver.SetActive(true);
         if (textoMotivoDerrota != null) textoMotivoDerrota.SetText(motivo);
 
-        // NOVO: Exibe a pontuação total de eliminações ao perder
+        // Exibe a pontuação total de eliminações
         if (textoPontuacaoDerrota != null)
         {
             textoPontuacaoDerrota.SetText("ZUMBIS ELIMINADOS: {0}", zumbisMortosTotais);
@@ -175,6 +178,7 @@ public class GameFlowManager : MonoBehaviour
 
         if (telaVitoria != null) telaVitoria.SetActive(true);
 
+        // Exibe a pontuação total de eliminações
         if (textoPontuacaoVitoria != null)
         {
             textoPontuacaoVitoria.SetText("ZUMBIS ELIMINADOS: {0}", zumbisMortosTotais);

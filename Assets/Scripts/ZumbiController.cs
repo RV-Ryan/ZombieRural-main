@@ -9,15 +9,16 @@ public class ZumbiController : MonoBehaviour
     [Header("Movimentação e Visão")]
     public float velocidadeAndar = 1.0f;
     public float velocidadeCorrer = 2.5f;
-    public float distanciaVisao = 6.0f;    // Distância em que ele avista o jogador e dá o Taunt
+    public float distanciaVisao = 6.0f;    
     public float alcanceAtaque = 0.8f;
 
     [Header("Combate e Vida")]
     public int vidaMaxima = 100;
     public int danoAtaque = 10;
     public float tempoEntreAtaques = 1.2f;
-    public float duracaoTaunt = 1.0f;      // Tempo que ele fica parado gritando antes de correr
+    public float duracaoTaunt = 1.0f;
 
+    [Header("Triggers")]
     private int vidaAtual;
     private float proximoAtaque = 0f;
     private bool estaMorto = false;
@@ -37,7 +38,6 @@ public class ZumbiController : MonoBehaviour
         // Busca pelo nome exato do objeto de imagem da barra de vida para não errar
         if (barraVidaZumbi == null)
         {
-            // Altere "BarraHP" se o objeto da imagem vermelha dentro do zumbi tiver outro nome!
             Transform tBarra = transform.Find("Canvas/BarraHP");
             if (tBarra == null) tBarra = transform.Find("BarraHP");
 
@@ -81,14 +81,14 @@ public class ZumbiController : MonoBehaviour
             anim.SetFloat("MoveY", direcao.y);
         }
 
-        // 1. Avistou o jogador pela primeira vez -> Faz Taunt
+        // Avistou o jogador pela primeira vez -> Faz Taunt
         if (!jaAvistouJogador && distancia <= distanciaVisao)
         {
             StartCoroutine(ExecutarTaunt());
             return;
         }
 
-        // 2. Comportamento de perseguição e ataque
+        // Comportamento de perseguição e ataque
         if (distancia <= alcanceAtaque)
         {
             // Chegou perto: para de andar/correr e ataca
@@ -131,7 +131,6 @@ public class ZumbiController : MonoBehaviour
 
     void UpdateEstadosMovimento(bool andando, bool correndo)
     {
-        // Mantendo suporte ao nome antigo por precaução
         AtualizarEstadosMovimento(andando, correndo);
     }
 
@@ -187,7 +186,7 @@ public class ZumbiController : MonoBehaviour
             anim.SetTrigger("Die");
         }
 
-        // Encontra o jogador direto pelo script e soma +1 no contador
+        // Encontra o jogador direto pelo script e soma +1 no contador (erro que ocorria não contabilizando mortes)
         PlayerController player = FindFirstObjectByType<PlayerController>();
         if (player != null)
         {

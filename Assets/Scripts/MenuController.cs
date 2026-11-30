@@ -4,15 +4,15 @@ using UnityEngine.UI;
 public class MenuController : MonoBehaviour
 {
     [Header("Telas Principais")]
-    public GameObject menuInicial;      // Tela 1: Menu Principal
-    public GameObject telaSelecao;      // Tela 2: Seleção de Personagem
-    public GameObject gameplay;         // Tela 3: Cenário do jogo + HUD
+    public GameObject menuInicial;      
+    public GameObject telaSelecao;      
+    public GameObject gameplay;         
 
     [Header("Painéis Informativos")]
-    public GameObject painelObjetivo;   // Painel explicando a missão do jogo
-    public GameObject painelComoJogar;  // Painel mostrando os controles (WASD, Mouse, R)
+    public GameObject painelObjetivo;   
+    public GameObject painelComoJogar;  
 
-    [Header("Animações do Jogador no Mapa")]
+    [Header("Seletor para Animações do Jogador no Mapa")]
     public Animator animatorDoJogador;
     public RuntimeAnimatorController animacoesCapitaSilva;
     public RuntimeAnimatorController animacoesCapitaoSilva;
@@ -33,7 +33,7 @@ public class MenuController : MonoBehaviour
         Time.timeScale = 0f;
     }
 
-    // --- NAVEGAÇÃO ENTRE TELAS ---
+    // Navegação da Interface
 
     public void AbrirSelecaoDePersonagem()
     {
@@ -51,14 +51,14 @@ public class MenuController : MonoBehaviour
         if (painelComoJogar != null) painelComoJogar.SetActive(true);
     }
 
-    // Conecte esta função nos botões "Voltar / Fechar" dentro dos painéis
+    // Botão "Voltar"
     public void FecharPaineisInformativos()
     {
         if (painelObjetivo != null) painelObjetivo.SetActive(false);
         if (painelComoJogar != null) painelComoJogar.SetActive(false);
     }
 
-    // --- SELEÇÃO DE PERSONAGEM ---
+    // Seletor de Personagem
 
     public void EscolherCapitaSilva()
     {

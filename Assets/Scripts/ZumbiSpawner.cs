@@ -12,7 +12,7 @@ public class ZumbiSpawner : MonoBehaviour
     public Transform[] pontosAbertos;
     public Transform[] pontosBecos;
 
-    [Header("Configuração de Tempo")]
+    [Header("Delay para Spawn")]
     public float tempoEntreSpawnsConstantes = 10f;
 
     [Header("Ponto de Resgate")]

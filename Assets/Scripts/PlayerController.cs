@@ -5,7 +5,7 @@ using System.Collections;
 
 public class PlayerController : MonoBehaviour
 {
-    [Header("Movimentação")]
+    [Header("Movimentação e Animação")]
     public float speed = 3.0f;
     private Rigidbody2D rb;
     private Animator anim;
@@ -20,10 +20,10 @@ public class PlayerController : MonoBehaviour
     private bool estaMorto = false;
 
     [Header("Sistema de Munição e Recarga")]
-    public int balasNoPenteMax = 30;       // Capacidade máxima do pente
-    public int balasNoPenteAtual;          // Balas prontas para atirar
-    public int municaoReservaMax = 90;     // Máximo de munição reserva carregada
-    public int municaoReservaAtual;        // Munição total na mochila
+    public int balasNoPenteMax = 30;       
+    public int balasNoPenteAtual;          
+    public int municaoReservaMax = 90;     
+    public int municaoReservaAtual;        
     public KeyCode teclaRecarregar = KeyCode.R;
     private bool estaRecarregando = false;
 
@@ -39,7 +39,7 @@ public class PlayerController : MonoBehaviour
     [Header("HUD")]
     public Image barraVidaHUD;
     public TextMeshProUGUI textoKills;
-    public TextMeshProUGUI textoMunicao;   // Arraste um texto TMP aqui para exibir "30 / 90"
+    public TextMeshProUGUI textoMunicao;   
     private int totalKills = 0;
 
     void Start()
@@ -262,7 +262,7 @@ public class PlayerController : MonoBehaviour
         }
     }
 
-    // Método chamado externamente pela caixa de cura
+    // Curar com HealBox
     public void CurarVida(int quantidadeCura)
     {
         if (estaMorto) return;
@@ -272,7 +272,7 @@ public class PlayerController : MonoBehaviour
         AtualizarHUDVida();
     }
 
-    // Método chamado externamente pela caixa de munição
+    // Ganhar munição com AmmoBox
     public void GanharMunicao(int quantidadeMunicao)
     {
         if (estaMorto) return;
