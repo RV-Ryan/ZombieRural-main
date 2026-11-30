@@ -33,7 +33,7 @@ Transform:
   m_Children:
   - {fileID: 1798685195654315061}
   - {fileID: 5078689570402839248}
-  - {fileID: 5396362012979581404}
+  - {fileID: 4166998253255262751}
   m_Father: {fileID: 6169479608566494521}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1839735485 &855659105574853481
@@ -25993,6 +25993,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 05df4296871cdbb46a0257c0c9aa9393, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  quantidadeBalas: 30
 --- !u!61 &3875342430901618218
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -26131,7 +26132,7 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
---- !u!1 &5061331415900700211
+--- !u!1 &3858348772445703503
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -26139,9 +26140,9 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 5396362012979581404}
-  - component: {fileID: 8227911079021345112}
-  - component: {fileID: 2553747250334703515}
+  - component: {fileID: 4166998253255262751}
+  - component: {fileID: 128600523450683069}
+  - component: {fileID: 4489937237456416524}
   m_Layer: 0
   m_Name: HealBox
   m_TagString: Untagged
@@ -26149,13 +26150,13 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!4 &5396362012979581404
+--- !u!4 &4166998253255262751
 Transform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5061331415900700211}
+  m_GameObject: {fileID: 3858348772445703503}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 222, y: -108, z: 0}
@@ -26164,26 +26165,26 @@ Transform:
   m_Children: []
   m_Father: {fileID: 3052407228266893013}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &8227911079021345112
+--- !u!114 &128600523450683069
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5061331415900700211}
+  m_GameObject: {fileID: 3858348772445703503}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 4ea570dc4661da147a4d6c973dc0da24, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   quantidadeCura: 20
---- !u!61 &2553747250334703515
+--- !u!61 &4489937237456416524
 BoxCollider2D:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5061331415900700211}
+  m_GameObject: {fileID: 3858348772445703503}
   m_Enabled: 1
   serializedVersion: 3
   m_Density: 1
@@ -26268,7 +26269,7 @@ Grid:
   m_CellGap: {x: 0, y: 0, z: 0}
   m_CellLayout: 2
   m_CellSwizzle: 0
---- !u!114 &5492459497662190371
+--- !u!114 &1414530159270445730
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
